@@ -114,7 +114,7 @@
             &kp TAB    &kp GRAVE  &kp UP    &kp EQUAL  &kp LBRC    &kp R  &kp E  &kp W  &kp Q  &kp TAB
             &kp DEL    &kp LEFT   &kp DOWN  &kp RIGHT  &kp MINUS   &kp F  &kp A  &kp S  &kp D  &kp LCTRL
 &kp LSHIFT  &kp ESC    &kp HOME   &kp END   &kp PG_UP  &kp PG_DN   &kp B  &kp Z  &kp X  &kp C  &kp V  &kp LSHIFT
-                                  &kp LGUI  &kp LCTRL  &trans      &mo ONEHAND2  &kp SPACE  &kp LALT
+                                  &kp LGUI  &kp LCTRL  &trans      &mo ONEHAND2  &kp SPACE  &kp ENTER
             >;
         };
 
@@ -133,14 +133,14 @@
             // ┏━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┓
             // ┃   SHIFT   ┃    ESC    ┃    F7     ┃    F8     ┃    F9     ┃   HOME    ┃   ┃     0     ┃     5     ┃     8     ┃     6     ┃     7     ┃    ESC    ┃
             // ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┫   ┣━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━╋━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
-            //                                     ┃    WIN    ┃    F10    ┃  TO BASE  ┃   ┃   CTRL    ┃   SPACE   ┃   ENTER   ┃
+            //                                     ┃    WIN    ┃    F10    ┃  TO BASE  ┃   ┃   CTRL    ┃   SPACE   ┃   ALT   ┃
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
             &kp TAB    &kp F1   &kp F2  &kp F3  &kp PG_UP     &kp GRAVE  &kp N1  &kp W   &kp N2  &kp TAB
             &kp LCTRL  &kp F4   &kp F5  &kp F6  &kp PG_DN     &kp N9     &kp N3  &kp S   &kp N4  &trans
 &kp LSHIFT  &kp ESC    &kp F7   &kp F8  &kp F9  &kp HOME      &kp N0     &kp N5  &kp N8  &kp N6  &kp N7  &kp ESC
-                              &kp LGUI  &kp F10  &to BASE   &kp LCTRL  &kp SPACE  &kp ENTER
+                              &kp LGUI  &kp F10  &to BASE   &kp LCTRL  &kp SPACE  &kp ALT
             >;
         };
     };
